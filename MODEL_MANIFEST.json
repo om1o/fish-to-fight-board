@@ -1,0 +1,1009 @@
+{
+  "project": "Fish to Fight — Moonwake Cove V0.1",
+  "studio": "Aston Studios",
+  "engine": "Godot 4.7.2 (Forward+) first, Unity later",
+  "repo_local": "C:\\Users\\omiol\\Projects\\fish-to-fight",
+  "repo_github": "https://github.com/om1o/fish-to-fight",
+  "site_url": "https://om1o.github.io/fish-to-fight-board/",
+  "manifest_url": "https://om1o.github.io/fish-to-fight-board/MODEL_MANIFEST.json",
+  "tripo_license": "Tripo Pro active (private generations carry commercial rights)",
+  "ports": {
+    "blender_mcp": 9876,
+    "tripo_blender_bridge": 60600,
+    "tripo_godot_bridge": 60650
+  },
+  "counts": {
+    "total": 56,
+    "in_godot": 15,
+    "raw_needs_rig": 2,
+    "needs_generation_has_ref": 19,
+    "needs_generation_text_only": 20
+  },
+  "style_suffix": "Stylized anime coastal 3D game asset, clean readable silhouette, soft rounded bevels, hand-painted matte base color texture with NO baked glossy highlights or harsh shadows, muted natural palette of warm driftwood, pale coastal stone, sea-green teal, and aged brass, single standalone isolated object, centered at origin, no base, no pedestal, no background, no text, game-ready low-to-medium poly topology.",
+  "assets": [
+    {
+      "id": "tidekeeper",
+      "name": "Tidekeeper (Hero)",
+      "category": "Hero",
+      "priority_tier": "0_hero_raw_do_not_regenerate",
+      "status": "raw_needs_rig",
+      "godot_path": "res://assets/models/raw/Tidekeeper.fbx",
+      "reference_image_url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/01_Art_References/Existing_Single_Asset_References/Characters/Tidekeeper.png",
+      "tripo_prompt": "DO NOT REGENERATE — existing Tidekeeper.fbx (24,944 verts / 50,004 tris, 4x4K PBR, unrigged) lives on the hub. Rig/optimize a copy only.",
+      "notes": "Auto-loaded by scripts/player_controller.gd once placed at res://assets/models/tidekeeper.glb."
+    },
+    {
+      "id": "shore_grass_tuft",
+      "name": "Shore grass tuft",
+      "category": "Nature",
+      "priority_tier": "1_in_godot_now",
+      "status": "in_godot",
+      "triangles": 1496,
+      "godot_path": "res://assets/models/hub_new15/shore_grass_tuft.glb",
+      "reference_image_url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/13_Review/New15/shore_grass_tuft.png",
+      "tripo_prompt": "",
+      "notes": "Already imported & instanced in Moonwake Cove V0.1 demo (res://assets/models/hub_new15/shore_grass_tuft.glb)."
+    },
+    {
+      "id": "flower_patch",
+      "name": "Ordinary flower patch",
+      "category": "Nature",
+      "priority_tier": "1_in_godot_now",
+      "status": "in_godot",
+      "triangles": 6440,
+      "godot_path": "res://assets/models/hub_new15/flower_patch.glb",
+      "reference_image_url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/13_Review/New15/flower_patch.png",
+      "tripo_prompt": "",
+      "notes": "Already imported & instanced in Moonwake Cove V0.1 demo (res://assets/models/hub_new15/flower_patch.glb)."
+    },
+    {
+      "id": "cattail_clump",
+      "name": "Cattail clump",
+      "category": "Nature",
+      "priority_tier": "1_in_godot_now",
+      "status": "in_godot",
+      "triangles": 2500,
+      "godot_path": "res://assets/models/hub_new15/cattail_clump.glb",
+      "reference_image_url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/13_Review/New15/cattail_clump.png",
+      "tripo_prompt": "",
+      "notes": "Already imported & instanced in Moonwake Cove V0.1 demo (res://assets/models/hub_new15/cattail_clump.glb)."
+    },
+    {
+      "id": "fern",
+      "name": "Fern",
+      "category": "Nature",
+      "priority_tier": "1_in_godot_now",
+      "status": "in_godot",
+      "triangles": 5208,
+      "godot_path": "res://assets/models/hub_new15/fern.glb",
+      "reference_image_url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/13_Review/New15/fern.png",
+      "tripo_prompt": "",
+      "notes": "Already imported & instanced in Moonwake Cove V0.1 demo (res://assets/models/hub_new15/fern.glb)."
+    },
+    {
+      "id": "mossy_boulder",
+      "name": "Mossy boulder",
+      "category": "Nature",
+      "priority_tier": "1_in_godot_now",
+      "status": "in_godot",
+      "triangles": 424,
+      "godot_path": "res://assets/models/hub_new15/mossy_boulder.glb",
+      "reference_image_url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/13_Review/New15/mossy_boulder.png",
+      "tripo_prompt": "",
+      "notes": "Already imported & instanced in Moonwake Cove V0.1 demo (res://assets/models/hub_new15/mossy_boulder.glb)."
+    },
+    {
+      "id": "pebble_group",
+      "name": "Pebble group",
+      "category": "Nature",
+      "priority_tier": "1_in_godot_now",
+      "status": "in_godot",
+      "triangles": 480,
+      "godot_path": "res://assets/models/hub_new15/pebble_group.glb",
+      "reference_image_url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/13_Review/New15/pebble_group.png",
+      "tripo_prompt": "",
+      "notes": "Already imported & instanced in Moonwake Cove V0.1 demo (res://assets/models/hub_new15/pebble_group.glb)."
+    },
+    {
+      "id": "driftwood_branch",
+      "name": "Driftwood branch",
+      "category": "Nature",
+      "priority_tier": "1_in_godot_now",
+      "status": "in_godot",
+      "triangles": 410,
+      "godot_path": "res://assets/models/hub_new15/driftwood_branch.glb",
+      "reference_image_url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/13_Review/New15/driftwood_branch.png",
+      "tripo_prompt": "",
+      "notes": "Already imported & instanced in Moonwake Cove V0.1 demo (res://assets/models/hub_new15/driftwood_branch.glb)."
+    },
+    {
+      "id": "wooden_crate",
+      "name": "Wooden crate",
+      "category": "Village props",
+      "priority_tier": "1_in_godot_now",
+      "status": "in_godot",
+      "triangles": 5820,
+      "godot_path": "res://assets/models/hub_new15/wooden_crate.glb",
+      "reference_image_url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/13_Review/New15/wooden_crate.png",
+      "tripo_prompt": "",
+      "notes": "Already imported & instanced in Moonwake Cove V0.1 demo (res://assets/models/hub_new15/wooden_crate.glb)."
+    },
+    {
+      "id": "wooden_barrel",
+      "name": "Wooden barrel",
+      "category": "Village props",
+      "priority_tier": "1_in_godot_now",
+      "status": "in_godot",
+      "triangles": 7600,
+      "godot_path": "res://assets/models/hub_new15/wooden_barrel.glb",
+      "reference_image_url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/13_Review/New15/wooden_barrel.png",
+      "tripo_prompt": "",
+      "notes": "Already imported & instanced in Moonwake Cove V0.1 demo (res://assets/models/hub_new15/wooden_barrel.glb)."
+    },
+    {
+      "id": "rope_coil",
+      "name": "Rope coil",
+      "category": "Dock props",
+      "priority_tier": "1_in_godot_now",
+      "status": "in_godot",
+      "triangles": 8808,
+      "godot_path": "res://assets/models/hub_new15/rope_coil.glb",
+      "reference_image_url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/13_Review/New15/rope_coil.png",
+      "tripo_prompt": "",
+      "notes": "Already imported & instanced in Moonwake Cove V0.1 demo (res://assets/models/hub_new15/rope_coil.glb)."
+    },
+    {
+      "id": "dock_section",
+      "name": "Dock section",
+      "category": "Dock props",
+      "priority_tier": "1_in_godot_now",
+      "status": "in_godot",
+      "triangles": 6840,
+      "godot_path": "res://assets/models/hub_new15/dock_section.glb",
+      "reference_image_url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/13_Review/New15/dock_section.png",
+      "tripo_prompt": "",
+      "notes": "Already imported & instanced in Moonwake Cove V0.1 demo (res://assets/models/hub_new15/dock_section.glb)."
+    },
+    {
+      "id": "short_fence",
+      "name": "Short wooden fence",
+      "category": "Village props",
+      "priority_tier": "1_in_godot_now",
+      "status": "in_godot",
+      "triangles": 1548,
+      "godot_path": "res://assets/models/hub_new15/short_fence.glb",
+      "reference_image_url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/13_Review/New15/short_fence.png",
+      "tripo_prompt": "",
+      "notes": "Already imported & instanced in Moonwake Cove V0.1 demo (res://assets/models/hub_new15/short_fence.glb)."
+    },
+    {
+      "id": "signpost",
+      "name": "Blank signpost",
+      "category": "Village props",
+      "priority_tier": "1_in_godot_now",
+      "status": "in_godot",
+      "triangles": 656,
+      "godot_path": "res://assets/models/hub_new15/signpost.glb",
+      "reference_image_url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/13_Review/New15/signpost.png",
+      "tripo_prompt": "",
+      "notes": "Already imported & instanced in Moonwake Cove V0.1 demo (res://assets/models/hub_new15/signpost.glb)."
+    },
+    {
+      "id": "lantern_post",
+      "name": "Lantern post",
+      "category": "Village props",
+      "priority_tier": "1_in_godot_now",
+      "status": "in_godot",
+      "triangles": 3848,
+      "godot_path": "res://assets/models/hub_new15/lantern_post.glb",
+      "reference_image_url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/13_Review/New15/lantern_post.png",
+      "tripo_prompt": "",
+      "notes": "Already imported & instanced in Moonwake Cove V0.1 demo (res://assets/models/hub_new15/lantern_post.glb)."
+    },
+    {
+      "id": "footbridge",
+      "name": "Short footbridge",
+      "category": "Dock props",
+      "priority_tier": "1_in_godot_now",
+      "status": "in_godot",
+      "triangles": 11184,
+      "godot_path": "res://assets/models/hub_new15/footbridge.glb",
+      "reference_image_url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/13_Review/New15/footbridge.png",
+      "tripo_prompt": "",
+      "notes": "Already imported & instanced in Moonwake Cove V0.1 demo (res://assets/models/hub_new15/footbridge.glb)."
+    },
+    {
+      "id": "received_fish",
+      "name": "Received Fish (Raw FBX)",
+      "category": "Fish",
+      "priority_tier": "0_hero_raw_do_not_regenerate",
+      "status": "raw_needs_rig",
+      "godot_path": "res://assets/models/raw/Received_Fish.fbx",
+      "reference_image_url": "",
+      "tripo_prompt": "Geometry-only raw FBX already saved locally; keep untouched.",
+      "notes": "No UVs/materials/rig on raw FBX; preserve untouched."
+    },
+    {
+      "id": "willow_rod",
+      "name": "Willow Rod",
+      "category": "Fishing rods",
+      "stage": "First catch",
+      "priority_tier": "2_starter_demo_generate_next",
+      "status": "needs_generation_has_ref",
+      "godot_path": "res://assets/models/willow_rod.glb",
+      "reference_image_url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/01_Art_References/Existing_Single_Asset_References/Props/Willow_Rod.png",
+      "tripo_prompt": "Willow Rod: One slim willow fishing rod, with a clear grip and slender continuous shaft. Match the reference curve and bindings. Keep the rod by itself; do not generate a person, fish, floating fishing line, bobber, ground or water. Preserve space for a separate in-engine line and bobber. Any change to this imported rod mesh or its deformation rig must be requested from the user first.\n\nOriginal stylized 3D coastal fantasy game asset. Follow the attached approved single-object reference for silhouette and colors. Use rounded readable forms, clean surfaces, broad controlled highlights and soft anime-like shape language. Keep the established warm-timber, pale-stone, muted-green and turquoise-water art direction where relevant. No photoreal surface noise, futuristic parts, lettering, interface, background scene or decorative display base. Export actual colors and usable materials; do not rely on lighting baked into a preview. Stylized anime coastal 3D game asset, clean readable silhouette, soft rounded bevels, hand-painted matte base color texture with NO baked glossy highlights or harsh shadows, muted natural palette of warm driftwood, pale coastal stone, sea-green teal, and aged brass, single standalone isolated object, centered at origin, no base, no pedestal, no background, no text, game-ready low-to-medium poly topology.",
+      "notes": "Compare the existing Rod Willow draft to the bindings and curve in the reference. Replace it only if the first catch needs better art."
+    },
+    {
+      "id": "reed_minnow",
+      "name": "Reed Minnow",
+      "category": "Fish",
+      "stage": "First catch",
+      "priority_tier": "2_starter_demo_generate_next",
+      "status": "needs_generation_has_ref",
+      "godot_path": "res://assets/models/reed_minnow.glb",
+      "reference_image_url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/01_Art_References/Existing_Single_Asset_References/Fish/Reed_Minnow.png",
+      "tripo_prompt": "Reed Minnow: If a new Reed Minnow is chosen, make one small stylized fish matching the attached Reed Minnow reference: silver-olive back, cream belly and small rounded fins. Preserve a clean readable tail and separate visible fin silhouettes. No water, pedestal, hook, fishing line, aura or other fish. For the already received fish, first ask the user to provide its colored/textured export or a specific correction; do not silently change its species.\n\nOriginal stylized 3D coastal fantasy game asset. Follow the attached approved single-object reference for silhouette and colors. Use rounded readable forms, clean surfaces, broad controlled highlights and soft anime-like shape language. Keep the established warm-timber, pale-stone, muted-green and turquoise-water art direction where relevant. No photoreal surface noise, futuristic parts, lettering, interface, background scene or decorative display base. Export actual colors and usable materials; do not rely on lighting baked into a preview. Stylized anime coastal 3D game asset, clean readable silhouette, soft rounded bevels, hand-painted matte base color texture with NO baked glossy highlights or harsh shadows, muted natural palette of warm driftwood, pale coastal stone, sea-green teal, and aged brass, single standalone isolated object, centered at origin, no base, no pedestal, no background, no text, game-ready low-to-medium poly topology.",
+      "notes": "Identify the existing fish first. Its species is unknown and the received FBX lacks color, UVs and a rig. Look for its textured export before commissioning a minnow."
+    },
+    {
+      "id": "young_willow_tree",
+      "name": "Young willow tree",
+      "category": "Cove and gear",
+      "stage": "Visual shoreline after first catch",
+      "priority_tier": "2_starter_demo_generate_next",
+      "status": "needs_generation_has_ref",
+      "godot_path": "res://assets/models/young_willow_tree.glb",
+      "reference_image_url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/01_Art_References/New_Single_Assets/REF_Young_Willow_Tree.png",
+      "tripo_prompt": "Young willow tree: One young willow tree matching the attached reference, with a softly curved trunk, a readable branching structure and broad drooping foliage clusters. Keep the base at the trunk, with no planter, island, grass mat or rocks fused to it. Foliage should form clean intentional masses rather than noisy individual strands. Make the whole tree visible and preserve its stylized proportions.\n\nOriginal stylized 3D coastal fantasy game asset. Follow the attached approved single-object reference for silhouette and colors. Use rounded readable forms, clean surfaces, broad controlled highlights and soft anime-like shape language. Keep the established warm-timber, pale-stone, muted-green and turquoise-water art direction where relevant. No photoreal surface noise, futuristic parts, lettering, interface, background scene or decorative display base. Export actual colors and usable materials; do not rely on lighting baked into a preview. Stylized anime coastal 3D game asset, clean readable silhouette, soft rounded bevels, hand-painted matte base color texture with NO baked glossy highlights or harsh shadows, muted natural palette of warm driftwood, pale coastal stone, sea-green teal, and aged brass, single standalone isolated object, centered at origin, no base, no pedestal, no background, no text, game-ready low-to-medium poly topology.",
+      "notes": "After the first catch, compare Willow Sapling and Willow Tree with the reference silhouette from the shore."
+    },
+    {
+      "id": "wicker_creel",
+      "name": "Wicker creel",
+      "category": "Cove and gear",
+      "stage": "After the first catch",
+      "priority_tier": "2_starter_demo_generate_next",
+      "status": "needs_generation_has_ref",
+      "godot_path": "res://assets/models/wicker_creel.glb",
+      "reference_image_url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/01_Art_References/Existing_Single_Asset_References/Props/Wicker_Creel.png",
+      "tripo_prompt": "Wicker creel: One small wicker fishing creel matching the reference. Use broad readable woven bands, a clear opening and a simple carrying strap. Avoid microscopic woven geometry or loose fibers. Keep fish, person and terrain out of the asset. If an opening lid is required, it must be supplied as a deliberate separate piece rather than implied in the texture.\n\nOriginal stylized 3D coastal fantasy game asset. Follow the attached approved single-object reference for silhouette and colors. Use rounded readable forms, clean surfaces, broad controlled highlights and soft anime-like shape language. Keep the established warm-timber, pale-stone, muted-green and turquoise-water art direction where relevant. No photoreal surface noise, futuristic parts, lettering, interface, background scene or decorative display base. Export actual colors and usable materials; do not rely on lighting baked into a preview. Stylized anime coastal 3D game asset, clean readable silhouette, soft rounded bevels, hand-painted matte base color texture with NO baked glossy highlights or harsh shadows, muted natural palette of warm driftwood, pale coastal stone, sea-green teal, and aged brass, single standalone isolated object, centered at origin, no base, no pedestal, no background, no text, game-ready low-to-medium poly topology.",
+      "notes": "Check the existing wicker basket against the kept-fish interaction and the character scale."
+    },
+    {
+      "id": "braced_river_rod",
+      "name": "Braced River Rod",
+      "category": "Fishing rods",
+      "stage": "First rod upgrade",
+      "priority_tier": "2_starter_demo_generate_next",
+      "status": "needs_generation_has_ref",
+      "godot_path": "res://assets/models/braced_river_rod.glb",
+      "reference_image_url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/01_Art_References/Existing_Single_Asset_References/Props/Braced_River_Rod.png",
+      "tripo_prompt": "Braced River Rod: One upgraded fishing rod matching the Braced River Rod reference. Keep a clear hand grip, continuous shaft and visible structural bracing. Match the reference material colors and make the upgraded silhouette distinguishable from the Willow Rod. No baked fishing line, fish, effects or background. Preserve the intended grip location for integration; do not merge equipment into a character.\n\nOriginal stylized 3D coastal fantasy game asset. Follow the attached approved single-object reference for silhouette and colors. Use rounded readable forms, clean surfaces, broad controlled highlights and soft anime-like shape language. Keep the established warm-timber, pale-stone, muted-green and turquoise-water art direction where relevant. No photoreal surface noise, futuristic parts, lettering, interface, background scene or decorative display base. Export actual colors and usable materials; do not rely on lighting baked into a preview. Stylized anime coastal 3D game asset, clean readable silhouette, soft rounded bevels, hand-painted matte base color texture with NO baked glossy highlights or harsh shadows, muted natural palette of warm driftwood, pale coastal stone, sea-green teal, and aged brass, single standalone isolated object, centered at origin, no base, no pedestal, no background, no text, game-ready low-to-medium poly topology.",
+      "notes": "Compare Rod Braced during the first upgrade. Keep the starter rod separate."
+    },
+    {
+      "id": "brass_lantern",
+      "name": "Handheld brass lantern",
+      "category": "Cove and gear",
+      "stage": "Night atmosphere",
+      "priority_tier": "2_starter_demo_generate_next",
+      "status": "needs_generation_has_ref",
+      "godot_path": "res://assets/models/brass_lantern.glb",
+      "reference_image_url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/01_Art_References/Existing_Single_Asset_References/Props/Brass_Lantern.png",
+      "tripo_prompt": "Handheld brass lantern: One handheld brass lantern matching the reference. Keep a clear top handle, sturdy rounded frame and glass chamber. Use warm brass and restrained glass color. No hand, person, scenery or painted light rays. Keep the light glow out of the geometry; Unity will provide illumination. Export frame and glass material assignments distinctly where possible.\n\nOriginal stylized 3D coastal fantasy game asset. Follow the attached approved single-object reference for silhouette and colors. Use rounded readable forms, clean surfaces, broad controlled highlights and soft anime-like shape language. Keep the established warm-timber, pale-stone, muted-green and turquoise-water art direction where relevant. No photoreal surface noise, futuristic parts, lettering, interface, background scene or decorative display base. Export actual colors and usable materials; do not rely on lighting baked into a preview. Stylized anime coastal 3D game asset, clean readable silhouette, soft rounded bevels, hand-painted matte base color texture with NO baked glossy highlights or harsh shadows, muted natural palette of warm driftwood, pale coastal stone, sea-green teal, and aged brass, single standalone isolated object, centered at origin, no base, no pedestal, no background, no text, game-ready low-to-medium poly topology.",
+      "notes": "The handheld lantern is separate from the existing fixed lantern post and hanging market lamp."
+    },
+    {
+      "id": "starter_blade",
+      "name": "Starter Blade",
+      "category": "Equipment",
+      "stage": "First night combat test",
+      "priority_tier": "2_starter_demo_generate_next",
+      "status": "needs_generation_has_ref",
+      "godot_path": "res://assets/models/starter_blade.glb",
+      "reference_image_url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/01_Art_References/Existing_Single_Asset_References/Props/Starter_Blade.png",
+      "tripo_prompt": "Starter Blade: One stylized coastal-adventure starter sword matching the reference image. Preserve its simple hilt, broad readable blade silhouette and aged material palette. Make the complete object visible by itself, with no character, hand, sheath, impact or environment. Keep decoration restrained and original to this reference. It is a visual game prop; do not include real-world construction or manufacturing detail.\n\nOriginal stylized 3D coastal fantasy game asset. Follow the attached approved single-object reference for silhouette and colors. Use rounded readable forms, clean surfaces, broad controlled highlights and soft anime-like shape language. Keep the established warm-timber, pale-stone, muted-green and turquoise-water art direction where relevant. No photoreal surface noise, futuristic parts, lettering, interface, background scene or decorative display base. Export actual colors and usable materials; do not rely on lighting baked into a preview. Stylized anime coastal 3D game asset, clean readable silhouette, soft rounded bevels, hand-painted matte base color texture with NO baked glossy highlights or harsh shadows, muted natural palette of warm driftwood, pale coastal stone, sea-green teal, and aged brass, single standalone isolated object, centered at origin, no base, no pedestal, no background, no text, game-ready low-to-medium poly topology.",
+      "notes": "Keep this fantasy equipment asset separate from Tidekeeper. Check scale and readability in the first night scene."
+    },
+    {
+      "id": "reed_stalker",
+      "name": "Reed Stalker",
+      "category": "Shadows",
+      "stage": "First grounded shadow",
+      "priority_tier": "2_starter_demo_generate_next",
+      "status": "needs_generation_has_ref",
+      "godot_path": "res://assets/models/reed_stalker.glb",
+      "reference_image_url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/01_Art_References/Existing_Single_Asset_References/Shadows/Reed_Stalker.png",
+      "tripo_prompt": "Reed Stalker: One stylized shadow creature matching the Reed Stalker reference. Preserve the recognizable body, head and limb layout with clearly separated limb silhouettes. Use broad dark blue-violet forms and restrained eye accents, without gore, photoreal anatomy or futuristic armor. No smoke cloud, aura, ground, reeds or scenery fused to the body. Keep a clean neutral pose that allows later rigging review.\n\nOriginal stylized 3D coastal fantasy game asset. Follow the attached approved single-object reference for silhouette and colors. Use rounded readable forms, clean surfaces, broad controlled highlights and soft anime-like shape language. Keep the established warm-timber, pale-stone, muted-green and turquoise-water art direction where relevant. No photoreal surface noise, futuristic parts, lettering, interface, background scene or decorative display base. Export actual colors and usable materials; do not rely on lighting baked into a preview. Stylized anime coastal 3D game asset, clean readable silhouette, soft rounded bevels, hand-painted matte base color texture with NO baked glossy highlights or harsh shadows, muted natural palette of warm driftwood, pale coastal stone, sea-green teal, and aged brass, single standalone isolated object, centered at origin, no base, no pedestal, no background, no text, game-ready low-to-medium poly topology.",
+      "notes": "Use the creature reference when testing the first grounded shadow. Keep the outline clear against reeds."
+    },
+    {
+      "id": "mire_wisp",
+      "name": "Mire Wisp",
+      "category": "Shadows",
+      "stage": "First floating shadow",
+      "priority_tier": "2_starter_demo_generate_next",
+      "status": "needs_generation_has_ref",
+      "godot_path": "res://assets/models/mire_wisp.glb",
+      "reference_image_url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/01_Art_References/Existing_Single_Asset_References/Shadows/Mire_Wisp.png",
+      "tripo_prompt": "Mire Wisp: One compact stylized Mire Wisp core matching the reference. Preserve the distinct dark body silhouette and controlled glowing accents. Do not build a large opaque smoke cloud or environment into the model. The surrounding wisps, trails and glow will be separate runtime effects. Keep the model simple enough to read in the nighttime cove.\n\nOriginal stylized 3D coastal fantasy game asset. Follow the attached approved single-object reference for silhouette and colors. Use rounded readable forms, clean surfaces, broad controlled highlights and soft anime-like shape language. Keep the established warm-timber, pale-stone, muted-green and turquoise-water art direction where relevant. No photoreal surface noise, futuristic parts, lettering, interface, background scene or decorative display base. Export actual colors and usable materials; do not rely on lighting baked into a preview. Stylized anime coastal 3D game asset, clean readable silhouette, soft rounded bevels, hand-painted matte base color texture with NO baked glossy highlights or harsh shadows, muted natural palette of warm driftwood, pale coastal stone, sea-green teal, and aged brass, single standalone isolated object, centered at origin, no base, no pedestal, no background, no text, game-ready low-to-medium poly topology.",
+      "notes": "Check whether an animated Unity effect fully covers the first floating shadow. Use a mesh only if the approved design needs one."
+    },
+    {
+      "id": "fishbuyer_market_stall",
+      "name": "Fishbuyer market stall",
+      "category": "Cove and gear",
+      "stage": "First village sale",
+      "priority_tier": "2_starter_demo_generate_next",
+      "status": "needs_generation_has_ref",
+      "godot_path": "res://assets/models/fishbuyer_market_stall.glb",
+      "reference_image_url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/01_Art_References/New_Single_Assets/REF_Fishbuyer_Market_Stall.png",
+      "tripo_prompt": "Fishbuyer market stall: One fishbuyer market stall matching the attached reference, with warm timber, a clear counter and the referenced canopy structure. Keep usable space behind the counter. Do not include a merchant, text labels, floating UI, terrain or a whole street. Fish, baskets and loose tabletop goods should be separate when needed for interactions. Keep the construction readable from the game camera.\n\nOriginal stylized 3D coastal fantasy game asset. Follow the attached approved single-object reference for silhouette and colors. Use rounded readable forms, clean surfaces, broad controlled highlights and soft anime-like shape language. Keep the established warm-timber, pale-stone, muted-green and turquoise-water art direction where relevant. No photoreal surface noise, futuristic parts, lettering, interface, background scene or decorative display base. Export actual colors and usable materials; do not rely on lighting baked into a preview. Stylized anime coastal 3D game asset, clean readable silhouette, soft rounded bevels, hand-painted matte base color texture with NO baked glossy highlights or harsh shadows, muted natural palette of warm driftwood, pale coastal stone, sea-green teal, and aged brass, single standalone isolated object, centered at origin, no base, no pedestal, no background, no text, game-ready low-to-medium poly topology.",
+      "notes": "Compare Stall Fish to the approved counter and canopy before replacing the village shop."
+    },
+    {
+      "id": "open_fishing_skiff",
+      "name": "Open fishing skiff",
+      "category": "Cove and gear",
+      "stage": "Boat stage",
+      "priority_tier": "2_starter_demo_generate_next",
+      "status": "needs_generation_has_ref",
+      "godot_path": "res://assets/models/open_fishing_skiff.glb",
+      "reference_image_url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/01_Art_References/New_Single_Assets/REF_Open_Fishing_Skiff.png",
+      "tripo_prompt": "Open fishing skiff: One open wooden fishing skiff matching the reference. Keep a continuous hull, readable timber boards and clear interior room for the player. No water, waves, person, fish, terrain or pedestal. Oars and an anchor should be separate exportable parts if included; avoid fusing them across the usable interior. Keep the same warm stylized coastal materials.\n\nOriginal stylized 3D coastal fantasy game asset. Follow the attached approved single-object reference for silhouette and colors. Use rounded readable forms, clean surfaces, broad controlled highlights and soft anime-like shape language. Keep the established warm-timber, pale-stone, muted-green and turquoise-water art direction where relevant. No photoreal surface noise, futuristic parts, lettering, interface, background scene or decorative display base. Export actual colors and usable materials; do not rely on lighting baked into a preview. Stylized anime coastal 3D game asset, clean readable silhouette, soft rounded bevels, hand-painted matte base color texture with NO baked glossy highlights or harsh shadows, muted natural palette of warm driftwood, pale coastal stone, sea-green teal, and aged brass, single standalone isolated object, centered at origin, no base, no pedestal, no background, no text, game-ready low-to-medium poly topology.",
+      "notes": "One loan boat is planned. Compare Boat Fishing Skiff and Boat Rowboat for the same role. Only one accepted boat is needed."
+    },
+    {
+      "id": "stone_gate",
+      "name": "Old stone gate",
+      "category": "Cove and gear",
+      "stage": "Later map landmark",
+      "priority_tier": "2_starter_demo_generate_next",
+      "status": "needs_generation_has_ref",
+      "godot_path": "res://assets/models/stone_gate.glb",
+      "reference_image_url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/01_Art_References/Existing_Single_Asset_References/Environment/Stone_Gate.png",
+      "tripo_prompt": "Old stone gate: One old stone gate matching the reference, assembled from pale rounded weathered stones with a clear walk-through opening. Preserve the proportions and broad moss accents. No glowing portal, sci-fi details, terrain island, person or trees. Keep the opening empty and the stone edges intentional, with restrained surface wear rather than dense noise.\n\nOriginal stylized 3D coastal fantasy game asset. Follow the attached approved single-object reference for silhouette and colors. Use rounded readable forms, clean surfaces, broad controlled highlights and soft anime-like shape language. Keep the established warm-timber, pale-stone, muted-green and turquoise-water art direction where relevant. No photoreal surface noise, futuristic parts, lettering, interface, background scene or decorative display base. Export actual colors and usable materials; do not rely on lighting baked into a preview. Stylized anime coastal 3D game asset, clean readable silhouette, soft rounded bevels, hand-painted matte base color texture with NO baked glossy highlights or harsh shadows, muted natural palette of warm driftwood, pale coastal stone, sea-green teal, and aged brass, single standalone isolated object, centered at origin, no base, no pedestal, no background, no text, game-ready low-to-medium poly topology.",
+      "notes": "The existing fence gate is a different prop. Check the landmark silhouette and camera clearance."
+    },
+    {
+      "id": "copper_perch",
+      "name": "Copper Perch",
+      "category": "Fish",
+      "stage": "Expanded fish selection",
+      "priority_tier": "2_starter_demo_generate_next",
+      "status": "needs_generation_has_ref",
+      "godot_path": "res://assets/models/copper_perch.glb",
+      "reference_image_url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/01_Art_References/Existing_Single_Asset_References/Fish/Copper_Perch.png",
+      "tripo_prompt": "Copper Perch: One stylized Copper Perch matching the attached reference exactly for body shape, copper-toned color blocks, fins and eye placement. Keep the fish isolated in a neutral swimming pose. No hook, line, water, aura, pedestal or other fish. Preserve clean fin edges and a tail suitable for later swimming review.\n\nOriginal stylized 3D coastal fantasy game asset. Follow the attached approved single-object reference for silhouette and colors. Use rounded readable forms, clean surfaces, broad controlled highlights and soft anime-like shape language. Keep the established warm-timber, pale-stone, muted-green and turquoise-water art direction where relevant. No photoreal surface noise, futuristic parts, lettering, interface, background scene or decorative display base. Export actual colors and usable materials; do not rely on lighting baked into a preview. Stylized anime coastal 3D game asset, clean readable silhouette, soft rounded bevels, hand-painted matte base color texture with NO baked glossy highlights or harsh shadows, muted natural palette of warm driftwood, pale coastal stone, sea-green teal, and aged brass, single standalone isolated object, centered at origin, no base, no pedestal, no background, no text, game-ready low-to-medium poly topology.",
+      "notes": "Uncommon fish with copper-orange fins, muted olive flank, broad readable bars. Keep its silhouette clear underwater."
+    },
+    {
+      "id": "glassfin_bream",
+      "name": "Glassfin Bream",
+      "category": "Fish",
+      "stage": "Expanded fish selection",
+      "priority_tier": "2_starter_demo_generate_next",
+      "status": "needs_generation_has_ref",
+      "godot_path": "res://assets/models/glassfin_bream.glb",
+      "reference_image_url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/01_Art_References/Existing_Single_Asset_References/Fish/Glassfin_Bream.png",
+      "tripo_prompt": "Glassfin Bream: One stylized Glassfin Bream matching the attached reference for body profile, cool colors and delicate fin shapes. Keep broad readable color areas and clean fin edges; suggest translucent fins through materials without dissolving the whole body. Isolate the fish in a neutral pose. No water, environment, bubble cloud, line, hook, aura or pedestal.\n\nOriginal stylized 3D coastal fantasy game asset. Follow the attached approved single-object reference for silhouette and colors. Use rounded readable forms, clean surfaces, broad controlled highlights and soft anime-like shape language. Keep the established warm-timber, pale-stone, muted-green and turquoise-water art direction where relevant. No photoreal surface noise, futuristic parts, lettering, interface, background scene or decorative display base. Export actual colors and usable materials; do not rely on lighting baked into a preview. Stylized anime coastal 3D game asset, clean readable silhouette, soft rounded bevels, hand-painted matte base color texture with NO baked glossy highlights or harsh shadows, muted natural palette of warm driftwood, pale coastal stone, sea-green teal, and aged brass, single standalone isolated object, centered at origin, no base, no pedestal, no background, no text, game-ready low-to-medium poly topology.",
+      "notes": "Uncommon fish with round pearl body, blue-green dorsal fin, soft glass-like fin tips. Keep its silhouette clear underwater."
+    },
+    {
+      "id": "lantern_koi",
+      "name": "Lantern Koi",
+      "category": "Fish",
+      "stage": "Expanded fish selection",
+      "priority_tier": "2_starter_demo_generate_next",
+      "status": "needs_generation_has_ref",
+      "godot_path": "res://assets/models/lantern_koi.glb",
+      "reference_image_url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/01_Art_References/Existing_Single_Asset_References/Fish/Lantern_Koi.png",
+      "tripo_prompt": "Lantern Koi: One stylized Lantern Koi following the attached reference for its koi-like body, fin shapes and color pattern. Use clean rounded forms and broad color blocks. Preserve any small accent areas as materials, without turning the entire fish into a light source. No aura, rays, water, environment, hook, line or pedestal. Keep a neutral swimming pose.\n\nOriginal stylized 3D coastal fantasy game asset. Follow the attached approved single-object reference for silhouette and colors. Use rounded readable forms, clean surfaces, broad controlled highlights and soft anime-like shape language. Keep the established warm-timber, pale-stone, muted-green and turquoise-water art direction where relevant. No photoreal surface noise, futuristic parts, lettering, interface, background scene or decorative display base. Export actual colors and usable materials; do not rely on lighting baked into a preview. Stylized anime coastal 3D game asset, clean readable silhouette, soft rounded bevels, hand-painted matte base color texture with NO baked glossy highlights or harsh shadows, muted natural palette of warm driftwood, pale coastal stone, sea-green teal, and aged brass, single standalone isolated object, centered at origin, no base, no pedestal, no background, no text, game-ready low-to-medium poly topology.",
+      "notes": "Rare fish with cream body with muted amber patches; no baked aura. Keep its silhouette clear underwater."
+    },
+    {
+      "id": "pebble_dace",
+      "name": "Pebble Dace",
+      "category": "Fish",
+      "stage": "Expanded fish selection",
+      "priority_tier": "2_starter_demo_generate_next",
+      "status": "needs_generation_has_ref",
+      "godot_path": "res://assets/models/pebble_dace.glb",
+      "reference_image_url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/01_Art_References/Existing_Single_Asset_References/Fish/Pebble_Dace.png",
+      "tripo_prompt": "Pebble Dace: One small stylized Pebble Dace matching the attached body proportions, subdued color blocks and rounded fin details. Keep the design clearly different from the Reed Minnow. Use an isolated neutral swimming pose with clean body and tail geometry. No pebbles, water, hook, line, aura, pedestal or background scene.\n\nOriginal stylized 3D coastal fantasy game asset. Follow the attached approved single-object reference for silhouette and colors. Use rounded readable forms, clean surfaces, broad controlled highlights and soft anime-like shape language. Keep the established warm-timber, pale-stone, muted-green and turquoise-water art direction where relevant. No photoreal surface noise, futuristic parts, lettering, interface, background scene or decorative display base. Export actual colors and usable materials; do not rely on lighting baked into a preview. Stylized anime coastal 3D game asset, clean readable silhouette, soft rounded bevels, hand-painted matte base color texture with NO baked glossy highlights or harsh shadows, muted natural palette of warm driftwood, pale coastal stone, sea-green teal, and aged brass, single standalone isolated object, centered at origin, no base, no pedestal, no background, no text, game-ready low-to-medium poly topology.",
+      "notes": "Common fish with warm grey body, subtle slate speckles, rounded snout. Keep its silhouette clear underwater."
+    },
+    {
+      "id": "stormfin_eel",
+      "name": "Stormfin Eel",
+      "category": "Fish",
+      "stage": "Later fish behavior",
+      "priority_tier": "2_starter_demo_generate_next",
+      "status": "needs_generation_has_ref",
+      "godot_path": "res://assets/models/stormfin_eel.glb",
+      "reference_image_url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/01_Art_References/Existing_Single_Asset_References/Fish/Stormfin_Eel.png",
+      "tripo_prompt": "Stormfin Eel: One stylized Stormfin Eel matching the attached long body, head and fin silhouette. Use a gently curved relaxed pose with a continuous readable body; avoid a tightly tangled coil or self-intersections. Follow the reference colors. No lightning, aura, water, fishing tackle, terrain or pedestal. Preserve clean geometry for a later non-humanoid swimming rig.\n\nOriginal stylized 3D coastal fantasy game asset. Follow the attached approved single-object reference for silhouette and colors. Use rounded readable forms, clean surfaces, broad controlled highlights and soft anime-like shape language. Keep the established warm-timber, pale-stone, muted-green and turquoise-water art direction where relevant. No photoreal surface noise, futuristic parts, lettering, interface, background scene or decorative display base. Export actual colors and usable materials; do not rely on lighting baked into a preview. Stylized anime coastal 3D game asset, clean readable silhouette, soft rounded bevels, hand-painted matte base color texture with NO baked glossy highlights or harsh shadows, muted natural palette of warm driftwood, pale coastal stone, sea-green teal, and aged brass, single standalone isolated object, centered at origin, no base, no pedestal, no background, no text, game-ready low-to-medium poly topology.",
+      "notes": "Ultra fish with dark teal body, cream belly, pale ribbon fins; no lightning baked into mesh. Keep its silhouette clear underwater."
+    },
+    {
+      "id": "suncrest_carp",
+      "name": "Suncrest Carp",
+      "category": "Fish",
+      "stage": "Later fish variety",
+      "priority_tier": "2_starter_demo_generate_next",
+      "status": "needs_generation_has_ref",
+      "godot_path": "res://assets/models/suncrest_carp.glb",
+      "reference_image_url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/01_Art_References/Existing_Single_Asset_References/Fish/Suncrest_Carp.png",
+      "tripo_prompt": "Suncrest Carp: One stylized Suncrest Carp matching the attached reference for its broad body, warm palette and distinctive fin/crest silhouette. Keep large intentional color areas and rounded surfaces. Isolate the fish in a neutral swimming pose with clean tail edges. No sun rays, halo, aura, water, hook, line or pedestal.\n\nOriginal stylized 3D coastal fantasy game asset. Follow the attached approved single-object reference for silhouette and colors. Use rounded readable forms, clean surfaces, broad controlled highlights and soft anime-like shape language. Keep the established warm-timber, pale-stone, muted-green and turquoise-water art direction where relevant. No photoreal surface noise, futuristic parts, lettering, interface, background scene or decorative display base. Export actual colors and usable materials; do not rely on lighting baked into a preview. Stylized anime coastal 3D game asset, clean readable silhouette, soft rounded bevels, hand-painted matte base color texture with NO baked glossy highlights or harsh shadows, muted natural palette of warm driftwood, pale coastal stone, sea-green teal, and aged brass, single standalone isolated object, centered at origin, no base, no pedestal, no background, no text, game-ready low-to-medium poly topology.",
+      "notes": "Legendary fish with muted gold body, large rounded scales, amber fan tail. Keep its silhouette clear underwater."
+    },
+    {
+      "id": "godly_goldfish",
+      "name": "Godly Goldfish",
+      "category": "Fish",
+      "stage": "Later rarity showcase",
+      "priority_tier": "2_starter_demo_generate_next",
+      "status": "needs_generation_has_ref",
+      "godot_path": "res://assets/models/godly_goldfish.glb",
+      "reference_image_url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/01_Art_References/Existing_Single_Asset_References/Fish/Godly_Goldfish.png",
+      "tripo_prompt": "Godly Goldfish: One stylized Godly Goldfish matching the approved fish reference for its body, fins and golden color blocks. Preserve the same coastal cartoon proportions as the other fish, with controlled broad highlights. No character, transformation, aura, halo, rays, water, pedestal or background. The Godly consumption effect is created separately in Unity.\n\nOriginal stylized 3D coastal fantasy game asset. Follow the attached approved single-object reference for silhouette and colors. Use rounded readable forms, clean surfaces, broad controlled highlights and soft anime-like shape language. Keep the established warm-timber, pale-stone, muted-green and turquoise-water art direction where relevant. No photoreal surface noise, futuristic parts, lettering, interface, background scene or decorative display base. Export actual colors and usable materials; do not rely on lighting baked into a preview. Stylized anime coastal 3D game asset, clean readable silhouette, soft rounded bevels, hand-painted matte base color texture with NO baked glossy highlights or harsh shadows, muted natural palette of warm driftwood, pale coastal stone, sea-green teal, and aged brass, single standalone isolated object, centered at origin, no base, no pedestal, no background, no text, game-ready low-to-medium poly topology.",
+      "notes": "Godly fish with warm soft gold, long distinct fins, broad clean eyes; aura authored separately. Keep its silhouette clear underwater."
+    },
+    {
+      "id": "mud_loach",
+      "name": "Mud Loach",
+      "category": "Fish",
+      "stage": "Expanded waters",
+      "priority_tier": "3_expansion_later",
+      "status": "needs_generation_text_only",
+      "godot_path": "res://assets/models/mud_loach.glb",
+      "reference_image_url": "",
+      "tripo_prompt": "Mud Loach: Reference brief only. Mud Loach. Common fish with soft russet body, cream underside, short whiskers. Keep its silhouette clear underwater. Match the approved single-subject sheet once supplied. stylized anime cel-shaded, glossy specular highlights, clean silhouettes, vibrant coastal lighting. Use a clear neutral background. Keep gameplay effects, UI, scene and ground separate. Stylized anime coastal 3D game asset, clean readable silhouette, soft rounded bevels, hand-painted matte base color texture with NO baked glossy highlights or harsh shadows, muted natural palette of warm driftwood, pale coastal stone, sea-green teal, and aged brass, single standalone isolated object, centered at origin, no base, no pedestal, no background, no text, game-ready low-to-medium poly topology.",
+      "notes": "Common fish with soft russet body, cream underside, short whiskers. Keep its silhouette clear underwater."
+    },
+    {
+      "id": "brook_sprat",
+      "name": "Brook Sprat",
+      "category": "Fish",
+      "stage": "Expanded waters",
+      "priority_tier": "3_expansion_later",
+      "status": "needs_generation_text_only",
+      "godot_path": "res://assets/models/brook_sprat.glb",
+      "reference_image_url": "",
+      "tripo_prompt": "Brook Sprat: Reference brief only. Brook Sprat. Common fish with blue-grey back, pale side stripe, small fork tail. Keep its silhouette clear underwater. Match the approved single-subject sheet once supplied. stylized anime cel-shaded, glossy specular highlights, clean silhouettes, vibrant coastal lighting. Use a clear neutral background. Keep gameplay effects, UI, scene and ground separate. Stylized anime coastal 3D game asset, clean readable silhouette, soft rounded bevels, hand-painted matte base color texture with NO baked glossy highlights or harsh shadows, muted natural palette of warm driftwood, pale coastal stone, sea-green teal, and aged brass, single standalone isolated object, centered at origin, no base, no pedestal, no background, no text, game-ready low-to-medium poly topology.",
+      "notes": "Common fish with blue-grey back, pale side stripe, small fork tail. Keep its silhouette clear underwater."
+    },
+    {
+      "id": "willow_trout",
+      "name": "Willow Trout",
+      "category": "Fish",
+      "stage": "Expanded waters",
+      "priority_tier": "3_expansion_later",
+      "status": "needs_generation_text_only",
+      "godot_path": "res://assets/models/willow_trout.glb",
+      "reference_image_url": "",
+      "tripo_prompt": "Willow Trout: Reference brief only. Willow Trout. Uncommon fish with sage-green back, cream flank, warm coral spots. Keep its silhouette clear underwater. Match the approved single-subject sheet once supplied. stylized anime cel-shaded, glossy specular highlights, clean silhouettes, vibrant coastal lighting. Use a clear neutral background. Keep gameplay effects, UI, scene and ground separate. Stylized anime coastal 3D game asset, clean readable silhouette, soft rounded bevels, hand-painted matte base color texture with NO baked glossy highlights or harsh shadows, muted natural palette of warm driftwood, pale coastal stone, sea-green teal, and aged brass, single standalone isolated object, centered at origin, no base, no pedestal, no background, no text, game-ready low-to-medium poly topology.",
+      "notes": "Uncommon fish with sage-green back, cream flank, warm coral spots. Keep its silhouette clear underwater."
+    },
+    {
+      "id": "harbor_mullet",
+      "name": "Harbor Mullet",
+      "category": "Fish",
+      "stage": "Expanded waters",
+      "priority_tier": "3_expansion_later",
+      "status": "needs_generation_text_only",
+      "godot_path": "res://assets/models/harbor_mullet.glb",
+      "reference_image_url": "",
+      "tripo_prompt": "Harbor Mullet: Reference brief only. Harbor Mullet. Uncommon fish with slate back, silver sides, broad blunt face. Keep its silhouette clear underwater. Match the approved single-subject sheet once supplied. stylized anime cel-shaded, glossy specular highlights, clean silhouettes, vibrant coastal lighting. Use a clear neutral background. Keep gameplay effects, UI, scene and ground separate. Stylized anime coastal 3D game asset, clean readable silhouette, soft rounded bevels, hand-painted matte base color texture with NO baked glossy highlights or harsh shadows, muted natural palette of warm driftwood, pale coastal stone, sea-green teal, and aged brass, single standalone isolated object, centered at origin, no base, no pedestal, no background, no text, game-ready low-to-medium poly topology.",
+      "notes": "Uncommon fish with slate back, silver sides, broad blunt face. Keep its silhouette clear underwater."
+    },
+    {
+      "id": "silver_barbel",
+      "name": "Silver Barbel",
+      "category": "Fish",
+      "stage": "Expanded waters",
+      "priority_tier": "3_expansion_later",
+      "status": "needs_generation_text_only",
+      "godot_path": "res://assets/models/silver_barbel.glb",
+      "reference_image_url": "",
+      "tripo_prompt": "Silver Barbel: Reference brief only. Silver Barbel. Rare fish with silver-green body, two short barbels, pale bronze fins. Keep its silhouette clear underwater. Match the approved single-subject sheet once supplied. stylized anime cel-shaded, glossy specular highlights, clean silhouettes, vibrant coastal lighting. Use a clear neutral background. Keep gameplay effects, UI, scene and ground separate. Stylized anime coastal 3D game asset, clean readable silhouette, soft rounded bevels, hand-painted matte base color texture with NO baked glossy highlights or harsh shadows, muted natural palette of warm driftwood, pale coastal stone, sea-green teal, and aged brass, single standalone isolated object, centered at origin, no base, no pedestal, no background, no text, game-ready low-to-medium poly topology.",
+      "notes": "Rare fish with silver-green body, two short barbels, pale bronze fins. Keep its silhouette clear underwater."
+    },
+    {
+      "id": "moonfin_char",
+      "name": "Moonfin Char",
+      "category": "Fish",
+      "stage": "Expanded waters",
+      "priority_tier": "3_expansion_later",
+      "status": "needs_generation_text_only",
+      "godot_path": "res://assets/models/moonfin_char.glb",
+      "reference_image_url": "",
+      "tripo_prompt": "Moonfin Char: Reference brief only. Moonfin Char. Rare fish with midnight-blue back, pale moon-shaped side spot, lilac fin edges. Keep its silhouette clear underwater. Match the approved single-subject sheet once supplied. stylized anime cel-shaded, glossy specular highlights, clean silhouettes, vibrant coastal lighting. Use a clear neutral background. Keep gameplay effects, UI, scene and ground separate. Stylized anime coastal 3D game asset, clean readable silhouette, soft rounded bevels, hand-painted matte base color texture with NO baked glossy highlights or harsh shadows, muted natural palette of warm driftwood, pale coastal stone, sea-green teal, and aged brass, single standalone isolated object, centered at origin, no base, no pedestal, no background, no text, game-ready low-to-medium poly topology.",
+      "notes": "Rare fish with midnight-blue back, pale moon-shaped side spot, lilac fin edges. Keep its silhouette clear underwater."
+    },
+    {
+      "id": "stoneback_catfish",
+      "name": "Stoneback Catfish",
+      "category": "Fish",
+      "stage": "Expanded waters",
+      "priority_tier": "3_expansion_later",
+      "status": "needs_generation_text_only",
+      "godot_path": "res://assets/models/stoneback_catfish.glb",
+      "reference_image_url": "",
+      "tripo_prompt": "Stoneback Catfish: Reference brief only. Stoneback Catfish. Rare fish with broad slate head, warm grey belly, blunt whiskers. Keep its silhouette clear underwater. Match the approved single-subject sheet once supplied. stylized anime cel-shaded, glossy specular highlights, clean silhouettes, vibrant coastal lighting. Use a clear neutral background. Keep gameplay effects, UI, scene and ground separate. Stylized anime coastal 3D game asset, clean readable silhouette, soft rounded bevels, hand-painted matte base color texture with NO baked glossy highlights or harsh shadows, muted natural palette of warm driftwood, pale coastal stone, sea-green teal, and aged brass, single standalone isolated object, centered at origin, no base, no pedestal, no background, no text, game-ready low-to-medium poly topology.",
+      "notes": "Rare fish with broad slate head, warm grey belly, blunt whiskers. Keep its silhouette clear underwater."
+    },
+    {
+      "id": "falls_crown_salmon",
+      "name": "Falls Crown Salmon",
+      "category": "Fish",
+      "stage": "Expanded waters",
+      "priority_tier": "3_expansion_later",
+      "status": "needs_generation_text_only",
+      "godot_path": "res://assets/models/falls_crown_salmon.glb",
+      "reference_image_url": "",
+      "tripo_prompt": "Falls Crown Salmon: Reference brief only. Falls Crown Salmon. Legendary fish with coral-silver body, broad crown-shaped dorsal outline. Keep its silhouette clear underwater. Match the approved single-subject sheet once supplied. stylized anime cel-shaded, glossy specular highlights, clean silhouettes, vibrant coastal lighting. Use a clear neutral background. Keep gameplay effects, UI, scene and ground separate. Stylized anime coastal 3D game asset, clean readable silhouette, soft rounded bevels, hand-painted matte base color texture with NO baked glossy highlights or harsh shadows, muted natural palette of warm driftwood, pale coastal stone, sea-green teal, and aged brass, single standalone isolated object, centered at origin, no base, no pedestal, no background, no text, game-ready low-to-medium poly topology.",
+      "notes": "Legendary fish with coral-silver body, broad crown-shaped dorsal outline. Keep its silhouette clear underwater."
+    },
+    {
+      "id": "mariner_rod",
+      "name": "Mariner Rod",
+      "category": "Fishing rods",
+      "stage": "Equipment upgrades",
+      "priority_tier": "3_expansion_later",
+      "status": "needs_generation_text_only",
+      "godot_path": "res://assets/models/mariner_rod.glb",
+      "reference_image_url": "",
+      "tripo_prompt": "Mariner Rod: Reference brief only. Mariner Rod. Compare the existing Rod Boat with a new approved Mariner Rod sheet before requesting another model. Match the approved single-subject sheet once supplied. stylized anime cel-shaded, glossy specular highlights, clean silhouettes, vibrant coastal lighting. Use a clear neutral background. Keep gameplay effects, UI, scene and ground separate. Stylized anime coastal 3D game asset, clean readable silhouette, soft rounded bevels, hand-painted matte base color texture with NO baked glossy highlights or harsh shadows, muted natural palette of warm driftwood, pale coastal stone, sea-green teal, and aged brass, single standalone isolated object, centered at origin, no base, no pedestal, no background, no text, game-ready low-to-medium poly topology.",
+      "notes": "Compare the existing Rod Boat with a new approved Mariner Rod sheet before requesting another model."
+    },
+    {
+      "id": "deepwater_rod",
+      "name": "Deepwater Rod",
+      "category": "Fishing rods",
+      "stage": "Equipment upgrades",
+      "priority_tier": "3_expansion_later",
+      "status": "needs_generation_text_only",
+      "godot_path": "res://assets/models/deepwater_rod.glb",
+      "reference_image_url": "",
+      "tripo_prompt": "Deepwater Rod: Reference brief only. Deepwater Rod. The fourth rod needs its own approved silhouette and color sheet. Match the approved single-subject sheet once supplied. stylized anime cel-shaded, glossy specular highlights, clean silhouettes, vibrant coastal lighting. Use a clear neutral background. Keep gameplay effects, UI, scene and ground separate. Stylized anime coastal 3D game asset, clean readable silhouette, soft rounded bevels, hand-painted matte base color texture with NO baked glossy highlights or harsh shadows, muted natural palette of warm driftwood, pale coastal stone, sea-green teal, and aged brass, single standalone isolated object, centered at origin, no base, no pedestal, no background, no text, game-ready low-to-medium poly topology.",
+      "notes": "The fourth rod needs its own approved silhouette and color sheet."
+    },
+    {
+      "id": "reed_cutlass",
+      "name": "Reed Cutlass",
+      "category": "Equipment",
+      "stage": "Equipment upgrades",
+      "priority_tier": "3_expansion_later",
+      "status": "needs_generation_text_only",
+      "godot_path": "res://assets/models/reed_cutlass.glb",
+      "reference_image_url": "",
+      "tripo_prompt": "Reed Cutlass: Reference brief only. Reed Cutlass. A later fantasy equipment upgrade. Await its approved standalone reference. Match the approved single-subject sheet once supplied. stylized anime cel-shaded, glossy specular highlights, clean silhouettes, vibrant coastal lighting. Use a clear neutral background. Keep gameplay effects, UI, scene and ground separate. Stylized anime coastal 3D game asset, clean readable silhouette, soft rounded bevels, hand-painted matte base color texture with NO baked glossy highlights or harsh shadows, muted natural palette of warm driftwood, pale coastal stone, sea-green teal, and aged brass, single standalone isolated object, centered at origin, no base, no pedestal, no background, no text, game-ready low-to-medium poly topology.",
+      "notes": "A later fantasy equipment upgrade. Await its approved standalone reference."
+    },
+    {
+      "id": "shore_spear",
+      "name": "Shore Spear",
+      "category": "Equipment",
+      "stage": "Equipment upgrades",
+      "priority_tier": "3_expansion_later",
+      "status": "needs_generation_text_only",
+      "godot_path": "res://assets/models/shore_spear.glb",
+      "reference_image_url": "",
+      "tripo_prompt": "Shore Spear: Reference brief only. Shore Spear. A planned coastal equipment prop. Confirm its identity separately from the earlier harpoon idea. Match the approved single-subject sheet once supplied. stylized anime cel-shaded, glossy specular highlights, clean silhouettes, vibrant coastal lighting. Use a clear neutral background. Keep gameplay effects, UI, scene and ground separate. Stylized anime coastal 3D game asset, clean readable silhouette, soft rounded bevels, hand-painted matte base color texture with NO baked glossy highlights or harsh shadows, muted natural palette of warm driftwood, pale coastal stone, sea-green teal, and aged brass, single standalone isolated object, centered at origin, no base, no pedestal, no background, no text, game-ready low-to-medium poly topology.",
+      "notes": "A planned coastal equipment prop. Confirm its identity separately from the earlier harpoon idea."
+    },
+    {
+      "id": "bog_lurker",
+      "name": "Bog Lurker",
+      "category": "Shadows",
+      "stage": "Night encounters",
+      "priority_tier": "3_expansion_later",
+      "status": "needs_generation_text_only",
+      "godot_path": "res://assets/models/bog_lurker.glb",
+      "reference_image_url": "",
+      "tripo_prompt": "Bog Lurker: Reference brief only. Bog Lurker. Water snatcher in marked glade den puddle. Use the existing behavior brief for silhouette review. Match the approved single-subject sheet once supplied. stylized anime cel-shaded, glossy specular highlights, clean silhouettes, vibrant coastal lighting. Use a clear neutral background. Keep gameplay effects, UI, scene and ground separate. Stylized anime coastal 3D game asset, clean readable silhouette, soft rounded bevels, hand-painted matte base color texture with NO baked glossy highlights or harsh shadows, muted natural palette of warm driftwood, pale coastal stone, sea-green teal, and aged brass, single standalone isolated object, centered at origin, no base, no pedestal, no background, no text, game-ready low-to-medium poly topology.",
+      "notes": "Water snatcher in marked glade den puddle. Use the existing behavior brief for silhouette review."
+    },
+    {
+      "id": "tide_archer",
+      "name": "Tide Archer",
+      "category": "Shadows",
+      "stage": "Night encounters",
+      "priority_tier": "3_expansion_later",
+      "status": "needs_generation_text_only",
+      "godot_path": "res://assets/models/tide_archer.glb",
+      "reference_image_url": "",
+      "tripo_prompt": "Tide Archer: Reference brief only. Tide Archer. Ranged creature on glade-den rock. Use the existing behavior brief for silhouette review. Match the approved single-subject sheet once supplied. stylized anime cel-shaded, glossy specular highlights, clean silhouettes, vibrant coastal lighting. Use a clear neutral background. Keep gameplay effects, UI, scene and ground separate. Stylized anime coastal 3D game asset, clean readable silhouette, soft rounded bevels, hand-painted matte base color texture with NO baked glossy highlights or harsh shadows, muted natural palette of warm driftwood, pale coastal stone, sea-green teal, and aged brass, single standalone isolated object, centered at origin, no base, no pedestal, no background, no text, game-ready low-to-medium poly topology.",
+      "notes": "Ranged creature on glade-den rock. Use the existing behavior brief for silhouette review."
+    },
+    {
+      "id": "shadow_mimic",
+      "name": "Shadow Mimic",
+      "category": "Shadows",
+      "stage": "Night encounters",
+      "priority_tier": "3_expansion_later",
+      "status": "needs_generation_text_only",
+      "godot_path": "res://assets/models/shadow_mimic.glb",
+      "reference_image_url": "",
+      "tripo_prompt": "Shadow Mimic: Reference brief only. Shadow Mimic. Fake rare fish silhouette in marked glade-den puddle. Use the existing behavior brief for silhouette review. Match the approved single-subject sheet once supplied. stylized anime cel-shaded, glossy specular highlights, clean silhouettes, vibrant coastal lighting. Use a clear neutral background. Keep gameplay effects, UI, scene and ground separate. Stylized anime coastal 3D game asset, clean readable silhouette, soft rounded bevels, hand-painted matte base color texture with NO baked glossy highlights or harsh shadows, muted natural palette of warm driftwood, pale coastal stone, sea-green teal, and aged brass, single standalone isolated object, centered at origin, no base, no pedestal, no background, no text, game-ready low-to-medium poly topology.",
+      "notes": "Fake rare fish silhouette in marked glade-den puddle. Use the existing behavior brief for silhouette review."
+    },
+    {
+      "id": "brackish_keeper",
+      "name": "Brackish Keeper",
+      "category": "Shadows",
+      "stage": "Night encounters",
+      "priority_tier": "3_expansion_later",
+      "status": "needs_generation_text_only",
+      "godot_path": "res://assets/models/brackish_keeper.glb",
+      "reference_image_url": "",
+      "tripo_prompt": "Brackish Keeper: Reference brief only. Brackish Keeper. Optional compact demo climax. Use the existing behavior brief for silhouette review. Match the approved single-subject sheet once supplied. stylized anime cel-shaded, glossy specular highlights, clean silhouettes, vibrant coastal lighting. Use a clear neutral background. Keep gameplay effects, UI, scene and ground separate. Stylized anime coastal 3D game asset, clean readable silhouette, soft rounded bevels, hand-painted matte base color texture with NO baked glossy highlights or harsh shadows, muted natural palette of warm driftwood, pale coastal stone, sea-green teal, and aged brass, single standalone isolated object, centered at origin, no base, no pedestal, no background, no text, game-ready low-to-medium poly topology.",
+      "notes": "Optional compact demo climax. Use the existing behavior brief for silhouette review."
+    },
+    {
+      "id": "npc_mara",
+      "name": "Mara · Fish buyer",
+      "category": "Traders",
+      "stage": "Village",
+      "priority_tier": "3_expansion_later",
+      "status": "needs_generation_text_only",
+      "godot_path": "res://assets/models/npc_mara.glb",
+      "reference_image_url": "",
+      "tripo_prompt": "Mara · Fish buyer: Reference brief only. Mara · Fish buyer. Adult fisher with warm grey tied-back hair, faded terracotta overshirt, cream apron, dark teal skirt/trousers, broad friendly silhouette. Match the approved single-subject sheet once supplied. stylized anime cel-shaded, glossy specular highlights, clean silhouettes, vibrant coastal lighting. Use a clear neutral background. Keep gameplay effects, UI, scene and ground separate. Stylized anime coastal 3D game asset, clean readable silhouette, soft rounded bevels, hand-painted matte base color texture with NO baked glossy highlights or harsh shadows, muted natural palette of warm driftwood, pale coastal stone, sea-green teal, and aged brass, single standalone isolated object, centered at origin, no base, no pedestal, no background, no text, game-ready low-to-medium poly topology.",
+      "notes": "Adult fisher with warm grey tied-back hair, faded terracotta overshirt, cream apron, dark teal skirt/trousers, broad friendly silhouette."
+    },
+    {
+      "id": "npc_bram",
+      "name": "Bram · Rod crafter",
+      "category": "Traders",
+      "stage": "Village",
+      "priority_tier": "3_expansion_later",
+      "status": "needs_generation_text_only",
+      "godot_path": "res://assets/models/npc_bram.glb",
+      "reference_image_url": "",
+      "tripo_prompt": "Bram · Rod crafter: Reference brief only. Bram · Rod crafter. Adult craftsperson, teal shirt under warm brown work apron, rolled cream cuffs, short dark hair, simple tool belt. Match the approved single-subject sheet once supplied. stylized anime cel-shaded, glossy specular highlights, clean silhouettes, vibrant coastal lighting. Use a clear neutral background. Keep gameplay effects, UI, scene and ground separate. Stylized anime coastal 3D game asset, clean readable silhouette, soft rounded bevels, hand-painted matte base color texture with NO baked glossy highlights or harsh shadows, muted natural palette of warm driftwood, pale coastal stone, sea-green teal, and aged brass, single standalone isolated object, centered at origin, no base, no pedestal, no background, no text, game-ready low-to-medium poly topology.",
+      "notes": "Adult craftsperson, teal shirt under warm brown work apron, rolled cream cuffs, short dark hair, simple tool belt."
+    },
+    {
+      "id": "npc_nessa",
+      "name": "Nessa · Boatkeeper",
+      "category": "Traders",
+      "stage": "Village",
+      "priority_tier": "3_expansion_later",
+      "status": "needs_generation_text_only",
+      "godot_path": "res://assets/models/npc_nessa.glb",
+      "reference_image_url": "",
+      "tripo_prompt": "Nessa · Boatkeeper: Reference brief only. Nessa · Boatkeeper. Adult sailor, muted blue-green jacket, cream scarf, brown boots, practical tied hair; no military or futuristic gear. Match the approved single-subject sheet once supplied. stylized anime cel-shaded, glossy specular highlights, clean silhouettes, vibrant coastal lighting. Use a clear neutral background. Keep gameplay effects, UI, scene and ground separate. Stylized anime coastal 3D game asset, clean readable silhouette, soft rounded bevels, hand-painted matte base color texture with NO baked glossy highlights or harsh shadows, muted natural palette of warm driftwood, pale coastal stone, sea-green teal, and aged brass, single standalone isolated object, centered at origin, no base, no pedestal, no background, no text, game-ready low-to-medium poly topology.",
+      "notes": "Adult sailor, muted blue-green jacket, cream scarf, brown boots, practical tied hair; no military or futuristic gear."
+    },
+    {
+      "id": "npc_ivo",
+      "name": "Ivo · Bait seller",
+      "category": "Traders",
+      "stage": "Village",
+      "priority_tier": "3_expansion_later",
+      "status": "needs_generation_text_only",
+      "godot_path": "res://assets/models/npc_ivo.glb",
+      "reference_image_url": "",
+      "tripo_prompt": "Ivo · Bait seller: Reference brief only. Ivo · Bait seller. Adult gardener-fisher, sage vest, cream shirt, brown cropped trousers, woven satchel, simple natural-colored hat. Match the approved single-subject sheet once supplied. stylized anime cel-shaded, glossy specular highlights, clean silhouettes, vibrant coastal lighting. Use a clear neutral background. Keep gameplay effects, UI, scene and ground separate. Stylized anime coastal 3D game asset, clean readable silhouette, soft rounded bevels, hand-painted matte base color texture with NO baked glossy highlights or harsh shadows, muted natural palette of warm driftwood, pale coastal stone, sea-green teal, and aged brass, single standalone isolated object, centered at origin, no base, no pedestal, no background, no text, game-ready low-to-medium poly topology.",
+      "notes": "Adult gardener-fisher, sage vest, cream shirt, brown cropped trousers, woven satchel, simple natural-colored hat."
+    }
+  ],
+  "hub_reference_images": [
+    {
+      "id": "dock_module",
+      "name": "Dock Module",
+      "category": "Boat and dock",
+      "priority": "First catch",
+      "notes": "Use the pictured object’s shape and palette. Decorative ground, shadows and nearby plants need not become part of the same mesh. This is a retained small reference; if important detail is unclear, request one improved image before spending credits.",
+      "url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/01_Art_References/Existing_Single_Asset_References/Environment/Dock_Module.png"
+    },
+    {
+      "id": "reed_minnow",
+      "name": "Reed Minnow",
+      "category": "Fish",
+      "priority": "First catch",
+      "notes": "One fish reference. Keep fins distinct; swimming animation and rarity effects are separate Unity tasks. This is a retained small reference; if important detail is unclear, request one improved image before spending credits.",
+      "url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/01_Art_References/Existing_Single_Asset_References/Fish/Reed_Minnow.png"
+    },
+    {
+      "id": "bobber",
+      "name": "Bobber",
+      "category": "Props and equipment",
+      "priority": "First catch",
+      "notes": "Use this as an appearance reference. Review the actual model before treating it as a usable game asset. This is a retained small reference; if important detail is unclear, request one improved image before spending credits.",
+      "url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/01_Art_References/Existing_Single_Asset_References/Props/Bobber.png"
+    },
+    {
+      "id": "willow_rod",
+      "name": "Willow Rod",
+      "category": "Props and equipment",
+      "priority": "First catch",
+      "notes": "Rod appearance reference. The fishing line and rod bending should be implemented separately in Unity. This is a retained small reference; if important detail is unclear, request one improved image before spending credits.",
+      "url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/01_Art_References/Existing_Single_Asset_References/Props/Willow_Rod.png"
+    },
+    {
+      "id": "ref_cattail_reeds",
+      "name": "Cattail reeds",
+      "category": "Nature",
+      "priority": "First shoreline",
+      "notes": "Keep the bobber visible when placing reeds beside fishing spots. Astra/Codex/Claude may make ordinary background versions locally. Follow ASTRA_ASSET_RULES.md; review first if the object becomes a landmark or important visual feature.",
+      "url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/01_Art_References/New_Single_Assets/REF_Cattail_Reeds.png"
+    },
+    {
+      "id": "ref_mossy_shore_boulder",
+      "name": "Mossy shore boulder",
+      "category": "Nature",
+      "priority": "First shoreline",
+      "notes": "Keep rounded pale stone and restrained moss; no tiny noisy surface details. Astra/Codex/Claude may make ordinary background versions locally. Follow ASTRA_ASSET_RULES.md; review first if the object becomes a landmark or important visual feature.",
+      "url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/01_Art_References/New_Single_Assets/REF_Mossy_Shore_Boulder.png"
+    },
+    {
+      "id": "ref_shore_grass_tuft",
+      "name": "Shore grass tuft",
+      "category": "Nature",
+      "priority": "First shoreline",
+      "notes": "Use the muted leaf colors and broad readable shapes. Small shoreline decoration; not a quest item. Astra/Codex/Claude may make ordinary background versions locally. Follow ASTRA_ASSET_RULES.md; review first if the object becomes a landmark or important visual feature.",
+      "url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/01_Art_References/New_Single_Assets/REF_Shore_Grass_Tuft.png"
+    },
+    {
+      "id": "ref_young_willow_tree",
+      "name": "Young willow tree",
+      "category": "Nature",
+      "priority": "First shoreline",
+      "notes": "Keep a clear trunk and soft foliage masses. Review underside geometry after exporting. This tree helps define the shoreline silhouette. Follow the selected reference and review important design changes before adoption.",
+      "url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/01_Art_References/New_Single_Assets/REF_Young_Willow_Tree.png"
+    },
+    {
+      "id": "bridge",
+      "name": "Bridge",
+      "category": "Boat and dock",
+      "priority": "Expanded demo",
+      "notes": "Use the pictured object’s shape and palette. Decorative ground, shadows and nearby plants need not become part of the same mesh. This is a retained small reference; if important detail is unclear, request one improved image before spending credits.",
+      "url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/01_Art_References/Existing_Single_Asset_References/Environment/Bridge.png"
+    },
+    {
+      "id": "ref_open_fishing_skiff",
+      "name": "Open fishing skiff",
+      "category": "Boat and dock",
+      "priority": "Expanded demo",
+      "notes": "Keep the hull open with space for the player. Anchoring, steering and fishing behavior are added in Unity.",
+      "url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/01_Art_References/New_Single_Assets/REF_Open_Fishing_Skiff.png"
+    },
+    {
+      "id": "ref_fishbuyer_market_stall",
+      "name": "Fish buyer market stall",
+      "category": "Buildings and village",
+      "priority": "Expanded demo",
+      "notes": "Reference for Mara’s fish-selling location. Do not generate decorative fish as part of the same joined model if they need to move.",
+      "url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/01_Art_References/New_Single_Assets/REF_Fishbuyer_Market_Stall.png"
+    },
+    {
+      "id": "lantern_post",
+      "name": "Lantern Post",
+      "category": "Buildings and village",
+      "priority": "Expanded demo",
+      "notes": "Use the pictured object’s shape and palette. Decorative ground, shadows and nearby plants need not become part of the same mesh. This is a retained small reference; if important detail is unclear, request one improved image before spending credits.",
+      "url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/01_Art_References/Existing_Single_Asset_References/Environment/Lantern_Post.png"
+    },
+    {
+      "id": "stone_gate",
+      "name": "Stone Gate",
+      "category": "Buildings and village",
+      "priority": "Expanded demo",
+      "notes": "Use the pictured object’s shape and palette. Decorative ground, shadows and nearby plants need not become part of the same mesh. This is a retained small reference; if important detail is unclear, request one improved image before spending credits.",
+      "url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/01_Art_References/Existing_Single_Asset_References/Environment/Stone_Gate.png"
+    },
+    {
+      "id": "copper_perch",
+      "name": "Copper Perch",
+      "category": "Fish",
+      "priority": "Expanded demo",
+      "notes": "One fish reference. Keep fins distinct; swimming animation and rarity effects are separate Unity tasks. This is a retained small reference; if important detail is unclear, request one improved image before spending credits.",
+      "url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/01_Art_References/Existing_Single_Asset_References/Fish/Copper_Perch.png"
+    },
+    {
+      "id": "glassfin_bream",
+      "name": "Glassfin Bream",
+      "category": "Fish",
+      "priority": "Expanded demo",
+      "notes": "One fish reference. Keep fins distinct; swimming animation and rarity effects are separate Unity tasks. This is a retained small reference; if important detail is unclear, request one improved image before spending credits.",
+      "url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/01_Art_References/Existing_Single_Asset_References/Fish/Glassfin_Bream.png"
+    },
+    {
+      "id": "godly_goldfish",
+      "name": "Godly Goldfish",
+      "category": "Fish",
+      "priority": "Expanded demo",
+      "notes": "One fish reference. Keep fins distinct; swimming animation and rarity effects are separate Unity tasks. This is a retained small reference; if important detail is unclear, request one improved image before spending credits.",
+      "url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/01_Art_References/Existing_Single_Asset_References/Fish/Godly_Goldfish.png"
+    },
+    {
+      "id": "lantern_koi",
+      "name": "Lantern Koi",
+      "category": "Fish",
+      "priority": "Expanded demo",
+      "notes": "One fish reference. Keep fins distinct; swimming animation and rarity effects are separate Unity tasks. This is a retained small reference; if important detail is unclear, request one improved image before spending credits.",
+      "url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/01_Art_References/Existing_Single_Asset_References/Fish/Lantern_Koi.png"
+    },
+    {
+      "id": "pebble_dace",
+      "name": "Pebble Dace",
+      "category": "Fish",
+      "priority": "Expanded demo",
+      "notes": "One fish reference. Keep fins distinct; swimming animation and rarity effects are separate Unity tasks. This is a retained small reference; if important detail is unclear, request one improved image before spending credits.",
+      "url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/01_Art_References/Existing_Single_Asset_References/Fish/Pebble_Dace.png"
+    },
+    {
+      "id": "stormfin_eel",
+      "name": "Stormfin Eel",
+      "category": "Fish",
+      "priority": "Expanded demo",
+      "notes": "One fish reference. Keep fins distinct; swimming animation and rarity effects are separate Unity tasks. This is a retained small reference; if important detail is unclear, request one improved image before spending credits.",
+      "url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/01_Art_References/Existing_Single_Asset_References/Fish/Stormfin_Eel.png"
+    },
+    {
+      "id": "suncrest_carp",
+      "name": "Suncrest Carp",
+      "category": "Fish",
+      "priority": "Expanded demo",
+      "notes": "One fish reference. Keep fins distinct; swimming animation and rarity effects are separate Unity tasks. This is a retained small reference; if important detail is unclear, request one improved image before spending credits.",
+      "url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/01_Art_References/Existing_Single_Asset_References/Fish/Suncrest_Carp.png"
+    },
+    {
+      "id": "stone_cluster",
+      "name": "Stone Cluster",
+      "category": "Nature",
+      "priority": "Expanded demo",
+      "notes": "Use the pictured object’s shape and palette. Decorative ground, shadows and nearby plants need not become part of the same mesh. Astra/Codex/Claude may make ordinary background versions locally. Follow ASTRA_ASSET_RULES.md; review first if the object becomes a landmark or important visual feature. This is a retained small reference; if important detail is unclear, request one improved image before spending credits.",
+      "url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/01_Art_References/Existing_Single_Asset_References/Environment/Stone_Cluster.png"
+    },
+    {
+      "id": "braced_river_rod",
+      "name": "Braced River Rod",
+      "category": "Props and equipment",
+      "priority": "Expanded demo",
+      "notes": "Rod appearance reference. The fishing line and rod bending should be implemented separately in Unity. This is a retained small reference; if important detail is unclear, request one improved image before spending credits.",
+      "url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/01_Art_References/Existing_Single_Asset_References/Props/Braced_River_Rod.png"
+    },
+    {
+      "id": "brass_lantern",
+      "name": "Brass Lantern",
+      "category": "Props and equipment",
+      "priority": "Expanded demo",
+      "notes": "Use this as an appearance reference. Review the actual model before treating it as a usable game asset. This is a retained small reference; if important detail is unclear, request one improved image before spending credits.",
+      "url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/01_Art_References/Existing_Single_Asset_References/Props/Brass_Lantern.png"
+    },
+    {
+      "id": "bread_pellet",
+      "name": "Bread Pellet",
+      "category": "Props and equipment",
+      "priority": "Expanded demo",
+      "notes": "Bait appearance reference. A small inventory icon may be enough initially; a detailed 3D model is not automatically required. This is a retained small reference; if important detail is unclear, request one improved image before spending credits.",
+      "url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/01_Art_References/Existing_Single_Asset_References/Props/Bread_Pellet.png"
+    },
+    {
+      "id": "camp_pan",
+      "name": "Camp Pan",
+      "category": "Props and equipment",
+      "priority": "Expanded demo",
+      "notes": "Use this as an appearance reference. Review the actual model before treating it as a usable game asset. This is a retained small reference; if important detail is unclear, request one improved image before spending credits.",
+      "url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/01_Art_References/Existing_Single_Asset_References/Props/Camp_Pan.png"
+    },
+    {
+      "id": "garden_worm",
+      "name": "Garden Worm",
+      "category": "Props and equipment",
+      "priority": "Expanded demo",
+      "notes": "Bait appearance reference. A small inventory icon may be enough initially; a detailed 3D model is not automatically required. This is a retained small reference; if important detail is unclear, request one improved image before spending credits.",
+      "url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/01_Art_References/Existing_Single_Asset_References/Props/Garden_Worm.png"
+    },
+    {
+      "id": "reed_grub",
+      "name": "Reed Grub",
+      "category": "Props and equipment",
+      "priority": "Expanded demo",
+      "notes": "Bait appearance reference. A small inventory icon may be enough initially; a detailed 3D model is not automatically required. This is a retained small reference; if important detail is unclear, request one improved image before spending credits.",
+      "url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/01_Art_References/Existing_Single_Asset_References/Props/Reed_Grub.png"
+    },
+    {
+      "id": "reed_line_spool",
+      "name": "Reed Line Spool",
+      "category": "Props and equipment",
+      "priority": "Expanded demo",
+      "notes": "Use this as an appearance reference. Review the actual model before treating it as a usable game asset. This is a retained small reference; if important detail is unclear, request one improved image before spending credits.",
+      "url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/01_Art_References/Existing_Single_Asset_References/Props/Reed_Line_Spool.png"
+    },
+    {
+      "id": "starter_blade",
+      "name": "Starter Blade",
+      "category": "Props and equipment",
+      "priority": "Expanded demo",
+      "notes": "Use this as an appearance reference. Review the actual model before treating it as a usable game asset. This is a retained small reference; if important detail is unclear, request one improved image before spending credits.",
+      "url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/01_Art_References/Existing_Single_Asset_References/Props/Starter_Blade.png"
+    },
+    {
+      "id": "wicker_creel",
+      "name": "Wicker Creel",
+      "category": "Props and equipment",
+      "priority": "Expanded demo",
+      "notes": "Use this as an appearance reference. Review the actual model before treating it as a usable game asset. This is a retained small reference; if important detail is unclear, request one improved image before spending credits.",
+      "url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/01_Art_References/Existing_Single_Asset_References/Props/Wicker_Creel.png"
+    },
+    {
+      "id": "mire_wisp",
+      "name": "Mire Wisp",
+      "category": "Shadows",
+      "priority": "Expanded demo",
+      "notes": "Fantasy shadow creature. Keep the silhouette readable at night; effects and combat behavior are authored in Unity. This is a retained small reference; if important detail is unclear, request one improved image before spending credits.",
+      "url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/01_Art_References/Existing_Single_Asset_References/Shadows/Mire_Wisp.png"
+    },
+    {
+      "id": "reed_stalker",
+      "name": "Reed Stalker",
+      "category": "Shadows",
+      "priority": "Expanded demo",
+      "notes": "Fantasy shadow creature. Keep the silhouette readable at night; effects and combat behavior are authored in Unity. This is a retained small reference; if important detail is unclear, request one improved image before spending credits.",
+      "url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/01_Art_References/Existing_Single_Asset_References/Shadows/Reed_Stalker.png"
+    },
+    {
+      "id": "01_tidekeeper_maskdown",
+      "name": "Existing Tidekeeper — full mask",
+      "category": "Existing character",
+      "priority": "Preserve existing design",
+      "notes": "Do not redraw or regenerate the hero. Keep the established stylized 16-year-old, teal cape and full wooden face mask. Ask for the existing export when needed.",
+      "url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/01_Art_References/Existing_Single_Asset_References/Character/01_Tidekeeper_MaskDown.png"
+    },
+    {
+      "id": "original_cove_empty",
+      "name": "Original Cove Empty",
+      "category": "Art direction",
+      "priority": "Context",
+      "notes": "Keep the existing painterly cartoon cove direction: clear turquoise water, soft light, warm timber and pale rounded stones. This is a reference, not verified gameplay.",
+      "url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/01_Art_References/Approved_Cove_And_Style/Original_Cove_Empty.webp"
+    },
+    {
+      "id": "original_cove_with_character",
+      "name": "Original Cove With Character",
+      "category": "Art direction",
+      "priority": "Context",
+      "notes": "Keep the existing painterly cartoon cove direction: clear turquoise water, soft light, warm timber and pale rounded stones. This is a reference, not verified gameplay.",
+      "url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/01_Art_References/Approved_Cove_And_Style/Original_Cove_With_Character.webp"
+    },
+    {
+      "id": "original_night_path",
+      "name": "Original Night Path",
+      "category": "Art direction",
+      "priority": "Context",
+      "notes": "Keep the existing painterly cartoon cove direction: clear turquoise water, soft light, warm timber and pale rounded stones. This is a reference, not verified gameplay.",
+      "url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/01_Art_References/Approved_Cove_And_Style/Original_Night_Path.webp"
+    },
+    {
+      "id": "water_targets",
+      "name": "Water Targets",
+      "category": "Art direction",
+      "priority": "Context",
+      "notes": "Keep the existing painterly cartoon cove direction: clear turquoise water, soft light, warm timber and pale rounded stones. This is a reference, not verified gameplay.",
+      "url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/01_Art_References/Approved_Cove_And_Style/Water_Targets.png"
+    },
+    {
+      "id": "expanded_cove_art_target",
+      "name": "Expanded cove — art target",
+      "category": "Map and world",
+      "priority": "Context",
+      "notes": "The cove is assembled from individual assets in Unity. The layout image and its SVG specify planned placement; the aerial illustration sets atmosphere.",
+      "url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/01_Art_References/Map/Expanded_Cove_Art_Target.png"
+    },
+    {
+      "id": "expanded_demo_layout",
+      "name": "Expanded demo — exact layout",
+      "category": "Map and world",
+      "priority": "Context",
+      "notes": "The cove is assembled from individual assets in Unity. The layout image and its SVG specify planned placement; the aerial illustration sets atmosphere.",
+      "url": "https://fish-to-fight-development-hub.aoraboracora.chatgpt.site/01_Art_References/Map/Expanded_Demo_Layout.png"
+    }
+  ]
+}
